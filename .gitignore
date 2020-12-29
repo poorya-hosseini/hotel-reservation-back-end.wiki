@@ -1,0 +1,27 @@
+**/target
+**/.project
+**/.settings
+**/.classpath
+
+# Igonred vaadin files
+**/VAADIN/**/*.css
+**/VAADIN/**/addons.scss
+**/bower_componenets
+/node_modules
+webpack.generated.js
+**/compiled-js
+package-lock.json
+package.json
+
+# Ignore IntelliJ files
+**/.*
+*.iml
+.idea
+.idea/workspace.xml
+.idea/**/tasks.xml
+.idea/**/usage.statistics.xml
+.idea/**/dictionaries
+.idea/**/shelf
+
+# Ignore h2 database
+/db
